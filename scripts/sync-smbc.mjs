@@ -8,6 +8,13 @@
  * older disappears from their site, so every run merges new days into the
  * existing history instead of replacing it.
  *
+ * The monthly PDFs (https://www.smbc.co.jp/market/backnumber/fixing/past.html,
+ * about 13 months online) list the daily 第一次公表仲値 (TTM) of USD / EUR / GBP /
+ * CHF only. They are parsed too: they fill days whose daily PDF is a scanned
+ * image, and scripts/backfill-smbc-wayback.mjs uses them for older history.
+ * Days known only from a monthly PDF are stored with src: 'monthly' and a ttm
+ * field; a daily PDF for the same day always takes precedence.
+ *
  * History is kept in two places:
  *   - Vercel Blob  smbc-rates-<timestamp>.json  (read by the app)
  *   - data/smbc-rates.json in the repo           (durable backup, committed by the workflow)
@@ -29,7 +36,7 @@ const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const REPO_FILE = path.join(ROOT, 'data', 'smbc-rates.json')
+export const REPO_FILE = path.join(ROOT, 'data', 'smbc-rates.json')
 const BLOB_PREFIX = 'smbc-rates'
 
 const SKIP_BLOB = process.env.SMBC_SKIP_BLOB === '1'
@@ -142,6 +149,98 @@ export async function parseSmbcPdf(buffer) {
   return { date, pub, rates }
 }
 
+const MONTHLY_LABELS = { 米ドル: 'USD', ユーロ: 'EUR', 英ポンド: 'GBP', スイスフラン: 'CHF' }
+// Generous plausibility bounds (JPY per 1 unit) to catch a misread column.
+const MONTHLY_BOUNDS = { USD: [60, 400], EUR: [60, 400], GBP: [80, 500], CHF: [50, 400] }
+
+/**
+ * Parse one monthly PDF ("YYYY年M月為替相場推移", landscape layout used since 2021).
+ * Returns { year, month, days: { 'YYYY-MM-DD': { USD: ttm, EUR: ttm, GBP: ttm, CHF: ttm } } }
+ *
+ * The lower table has a header row with the day numbers 1..31 and one row per
+ * currency; cells for non-business days are empty. Each value is assigned to
+ * the day whose header is horizontally closest. pdf.js sometimes merges
+ * adjacent cells into one string ("158.59 158.22 157.77"), so merged strings
+ * are split and each part is positioned proportionally within the string.
+ */
+export async function parseSmbcMonthlyPdf(buffer) {
+  const doc = await getDocument({ data: new Uint8Array(buffer), verbosity: 0 }).promise
+  const page = await doc.getPage(1)
+  const { items } = await page.getTextContent()
+  const tokens = items
+    .filter((i) => i.str.trim() && i.transform[1] === 0 && i.transform[2] === 0) // upright text only
+    .map((i) => ({ s: i.str.trim(), x: i.transform[4], y: i.transform[5], w: i.width }))
+  await doc.destroy()
+  if (tokens.length < 50) throw new ImageOnlyPdfError()
+
+  const title = tokens.find((t) => /^\d{4}年\d{1,2}月為替相場推移$/.test(t.s))
+  if (!title) throw new Error('Could not find "YYYY年M月為替相場推移" title (unsupported layout)')
+  const [, ys, ms] = title.s.match(/^(\d{4})年(\d{1,2})月/)
+  const year = parseInt(ys, 10)
+  const month = parseInt(ms, 10)
+  const daysInMonth = new Date(Date.UTC(year, month, 0)).getUTCDate()
+
+  // Day header: the row just below the title holding the numbers 1..N
+  const below = tokens.filter((t) => t.y < title.y && /^\d{1,2}$/.test(t.s))
+  const rowYs = [...new Set(below.map((t) => Math.round(t.y)))].sort((a, b) => b - a)
+  let header = null
+  for (const ry of rowYs) {
+    const row = below.filter((t) => Math.abs(t.y - ry) < 1.5)
+    if (row.length >= 28) { header = row; break }
+  }
+  if (!header) throw new Error('Could not find the day-number header row')
+  const dayCenters = header
+    .map((t) => ({ day: parseInt(t.s, 10), cx: t.x + t.w / 2 }))
+    .filter((d) => d.day >= 1 && d.day <= 31)
+    .sort((a, b) => a.cx - b.cx)
+  if (dayCenters.length < daysInMonth || dayCenters.some((d, i) => d.day !== i + 1)) {
+    throw new Error('Day-number header is not 1..N in order')
+  }
+  const spacing = (dayCenters[dayCenters.length - 1].cx - dayCenters[0].cx) / (dayCenters.length - 1)
+  const headerY = header[0].y
+
+  const days = {}
+  for (const [label, code] of Object.entries(MONTHLY_LABELS)) {
+    const lab = tokens.find((t) => t.s === label && t.y < headerY)
+    if (!lab) throw new Error(`Row label ${label} not found in daily table`)
+    const cells = tokens.filter((t) => Math.abs(t.y - lab.y) < 4 && t.x > lab.x + lab.w && t !== lab)
+    for (const c of cells) {
+      const parts = c.s.split(/\s+/)
+      if (!parts.every((p) => /^\d+\.\d+$/.test(p))) throw new Error(`Unexpected cell "${c.s}" in ${label} row`)
+      const perChar = c.w / c.s.length
+      let offset = 0
+      for (const p of parts) {
+        const start = c.s.indexOf(p, offset)
+        offset = start + p.length
+        const cx = c.x + (start + p.length / 2) * perChar
+        let best = dayCenters[0]
+        for (const d of dayCenters) if (Math.abs(d.cx - cx) < Math.abs(best.cx - cx)) best = d
+        if (Math.abs(best.cx - cx) > spacing * 0.45) throw new Error(`${label} value ${p} is not under any day column`)
+        if (best.day > daysInMonth) throw new Error(`${label} value ${p} is under day ${best.day} (month has ${daysInMonth})`)
+        const date = `${year}-${String(month).padStart(2, '0')}-${String(best.day).padStart(2, '0')}`
+        const dow = new Date(date + 'T00:00:00Z').getUTCDay()
+        if (dow === 0 || dow === 6) throw new Error(`${label} value ${p} falls on a weekend (${date})`)
+        const v = parseFloat(p)
+        const [lo, hi] = MONTHLY_BOUNDS[code]
+        if (v < lo || v > hi) throw new Error(`${label} value ${v} on ${date} is out of range`)
+        days[date] ??= {}
+        if (code in days[date]) throw new Error(`Two ${label} values for ${date}`)
+        days[date][code] = v
+      }
+    }
+  }
+
+  const dates = Object.keys(days).sort()
+  if (dates.length < 15) throw new Error(`Only ${dates.length} day(s) found — layout may have changed`)
+  for (const d of dates) {
+    const missing = Object.values(MONTHLY_LABELS).filter((c) => !(c in days[d]))
+    if (missing.length) throw new Error(`${d}: missing ${missing.join(', ')}`)
+  }
+  const out = {}
+  for (const d of dates) out[d] = days[d]
+  return { year, month, days: out }
+}
+
 // ─── Sources ──────────────────────────────────────────────────
 
 async function fetchBuffer(url) {
@@ -158,6 +257,13 @@ async function listPdfUrls() {
   return urls
 }
 
+async function listMonthlyPdfUrls() {
+  const url = new URL('past.html', INDEX_URL).toString()
+  const html = (await fetchBuffer(url)).toString('latin1')
+  const hrefs = [...html.matchAll(/href="([^"]*\/fixing\/pdf\/\d{6}\.pdf)"/g)].map((m) => m[1])
+  return [...new Set(hrefs)].map((h) => new URL(h, url).toString())
+}
+
 /** Date encoded in the file name, e.g. fixing2026122220261222.pdf → 2026-12-22 */
 function dateFromName(name) {
   const m = name.match(/fixing(\d{4})(\d{2})(\d{2})/)
@@ -166,11 +272,11 @@ function dateFromName(name) {
 
 // ─── History store ────────────────────────────────────────────
 
-function emptyStore() {
+export function emptyStore() {
   return { source: 'SMBC Exchange Quotations', note: 'JPY per `unit` of currency', updatedAt: null, dates: {} }
 }
 
-async function readRepoStore() {
+export async function readRepoStore() {
   try {
     return JSON.parse(await readFile(REPO_FILE, 'utf8'))
   } catch (e) {
@@ -189,15 +295,35 @@ async function readBlobStore() {
   return { store: await res.json(), blobs }
 }
 
-/** Merge b into a. For the same date, keep the earlier publication (第1公表 over later ones). */
-function mergeInto(a, b) {
+/** true if `next` should replace `cur` for the same date: daily PDF over monthly, then 第1公表 over later ones. */
+function isBetter(next, cur) {
+  if (!cur) return true
+  const rank = (d) => (d.src === 'monthly' ? 1 : 0)
+  if (rank(next) !== rank(cur)) return rank(next) < rank(cur)
+  return (next.pub ?? 1) < (cur.pub ?? 1)
+}
+
+/** Merge b into a, keeping the better entry for each date. */
+export function mergeInto(a, b) {
   for (const [date, day] of Object.entries(b.dates ?? {})) {
-    const cur = a.dates[date]
-    if (!cur || (day.pub ?? 1) < (cur.pub ?? 1)) a.dates[date] = day
+    if (isBetter(day, a.dates[date])) a.dates[date] = day
   }
 }
 
-function sortedStore(store) {
+/** Add the days of a parsed monthly PDF; returns how many dates were added. */
+export function addMonthly(store, parsed) {
+  let n = 0
+  for (const [date, vals] of Object.entries(parsed.days)) {
+    if (store.dates[date]) continue // a daily PDF (or the same monthly data) is already there
+    const rates = {}
+    for (const [code, ttm] of Object.entries(vals)) rates[code] = { unit: 1, tts: null, ttb: null, ttm }
+    store.dates[date] = { src: 'monthly', rates }
+    n++
+  }
+  return n
+}
+
+export function sortedStore(store) {
   const dates = {}
   for (const d of Object.keys(store.dates).sort()) dates[d] = store.dates[d]
   return { ...store, dates }
@@ -239,12 +365,11 @@ async function main() {
   let failed = 0
   for (const src of sources) {
     const nameDate = dateFromName(src.name)
-    if (nameDate && store.dates[nameDate]) continue // historical quotes never change
+    if (nameDate && store.dates[nameDate] && store.dates[nameDate].src !== 'monthly') continue // already have it
     try {
       const { date, pub, rates } = await parseSmbcPdf(await src.load())
       if (nameDate && nameDate !== date) console.warn(`  ${src.name}: file name date ${nameDate} ≠ PDF date ${date}, using PDF date`)
-      const cur = store.dates[date]
-      if (cur && (cur.pub ?? 1) <= pub) continue
+      if (!isBetter({ pub, rates }, store.dates[date])) continue
       store.dates[date] = { pub, rates }
       added++
       console.log(`  + ${date} (第${pub}公表, ${Object.keys(rates).length} currencies, USD TTS ${rates.USD.tts} / TTB ${rates.USD.ttb})`)
@@ -259,8 +384,27 @@ async function main() {
     }
   }
 
+  // Monthly PDFs: TTM for the four majors, fills days whose daily PDF had no text
+  if (!LOCAL_DIR) {
+    const murls = await listMonthlyPdfUrls()
+    console.log(`SMBC lists ${murls.length} monthly PDF(s)`)
+    for (const u of murls) {
+      const name = u.split('/').pop()
+      try {
+        const parsed = await parseSmbcMonthlyPdf(await fetchBuffer(u))
+        const n = addMonthly(store, parsed)
+        if (n > 0) console.log(`  + ${name}: ${n} day(s) of USD/EUR/GBP/CHF TTM`)
+        added += n
+      } catch (e) {
+        if (e instanceof ImageOnlyPdfError) { console.warn(`  - ${name}: ${e.message}`); continue }
+        failed++
+        console.error(`  ! ${name}: ${e.message}`)
+      }
+    }
+  }
+
   if (failed > 0 && added === 0) {
-    throw new Error(`All ${failed} PDF(s) failed to parse — not writing anything`)
+    throw new Error(`${failed} PDF(s) failed to parse and nothing new was found — not writing anything`)
   }
 
   const out = sortedStore(store)

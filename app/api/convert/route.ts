@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { getMizuhoData } from '@/lib/mizuho'
 import { getFrankfurterRates } from '@/lib/frankfurter'
 import { getMurcRates } from '@/lib/murc'
-import { getSmbcRates } from '@/lib/smbc'
+import { getSmbcRates, SMBC_MAX_LOOKBACK_DAYS } from '@/lib/smbc'
 import { convertAmount, formatNumber } from '@/lib/rates'
 import { ConvertRequest, ConvertResponse } from '@/lib/types'
 
@@ -60,6 +60,8 @@ export async function POST(req: NextRequest) {
     let rateMap: Record<string, Record<string, number | null>>
     let sortedDates: string[]
     let sourceLabel: string
+    let maxLookbackDays: number | undefined
+    let missingHint = ''
 
     if (source === 'mizuho') {
       const data = await getMizuhoData()
@@ -83,6 +85,12 @@ export async function POST(req: NextRequest) {
       rateMap = data.rateMap
       sortedDates = data.sortedDates
       sourceLabel = `SMBC ${(basis ?? 'ttm').toUpperCase()}`
+      // SMBC history has gaps (older days come from archived monthly PDFs), so never
+      // silently reach back further than a long holiday.
+      maxLookbackDays = SMBC_MAX_LOOKBACK_DAYS
+      if (data.fullFrom && targetDate < data.fullFrom) {
+        missingHint = ` (SMBC: before ${data.fullFrom} only TTM for USD / EUR / GBP / CHF is available, and some months are missing)`
+      }
     } else {
       const data = await getMurcRates(targetDate, basis ?? 'ttm')
       if (!data) {
@@ -97,7 +105,12 @@ export async function POST(req: NextRequest) {
       sourceLabel = `MURC ${(basis ?? 'ttm').toUpperCase()}`
     }
 
-    const out = convertAmount(rateMap, sortedDates, from, to, targetDate, amount)
+    let out: ReturnType<typeof convertAmount>
+    try {
+      out = convertAmount(rateMap, sortedDates, from, to, targetDate, amount, maxLookbackDays)
+    } catch (e) {
+      throw new Error((e instanceof Error ? e.message : String(e)) + missingHint)
+    }
     const resultStr = formatNumber(out.result, decimals, rounding ?? 'half_up')
     const usedDate = out.usedDate ?? '-'
     const cross = out.cross

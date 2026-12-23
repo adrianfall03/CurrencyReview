@@ -17,11 +17,16 @@ export function findBestDate(sortedDates: string[], target: string): string | nu
   return best
 }
 
+function daysBetween(a: string, b: string): number {
+  return Math.round((Date.parse(b + 'T00:00:00Z') - Date.parse(a + 'T00:00:00Z')) / 86400000)
+}
+
 export function getJpyPerUnit(
   rateMap: RateMap,
   sortedDates: string[],
   currency: string,
-  targetDate: string
+  targetDate: string,
+  maxLookbackDays?: number
 ): { rate: number | null; usedDate: string | null } {
   if (currency === 'JPY') return { rate: 1, usedDate: targetDate }
 
@@ -31,6 +36,7 @@ export function getJpyPerUnit(
   const startIdx = sortedDates.indexOf(startDate)
   for (let i = startIdx; i >= 0; i--) {
     const d = sortedDates[i]
+    if (maxLookbackDays !== undefined && daysBetween(d, targetDate) > maxLookbackDays) break
     const row = rateMap[d]
     if (!row) continue
     const raw = row[currency]
@@ -59,19 +65,27 @@ export function convertAmount(
   from: string,
   to: string,
   targetDate: string,
-  amount: number
+  amount: number,
+  maxLookbackDays?: number
 ): ConversionOutput {
   let amtJpy: number
   let usedDateFrom: string | null
   let jpyPerFrom: number
+
+  const notFound = (c: string) =>
+    new Error(
+      maxLookbackDays !== undefined
+        ? `No ${c} rate found within ${maxLookbackDays} days before ${targetDate}`
+        : `No rate found for ${c} on or before ${targetDate}`
+    )
 
   if (from === 'JPY') {
     amtJpy = amount
     usedDateFrom = targetDate
     jpyPerFrom = 1
   } else {
-    const { rate, usedDate } = getJpyPerUnit(rateMap, sortedDates, from, targetDate)
-    if (rate === null) throw new Error(`No rate found for ${from} on or before ${targetDate}`)
+    const { rate, usedDate } = getJpyPerUnit(rateMap, sortedDates, from, targetDate, maxLookbackDays)
+    if (rate === null) throw notFound(from)
     jpyPerFrom = rate
     usedDateFrom = usedDate
     amtJpy = amount * rate
@@ -86,8 +100,8 @@ export function convertAmount(
     usedDateTo = targetDate
     jpyPerTo = 1
   } else {
-    const { rate, usedDate } = getJpyPerUnit(rateMap, sortedDates, to, targetDate)
-    if (rate === null) throw new Error(`No rate found for ${to} on or before ${targetDate}`)
+    const { rate, usedDate } = getJpyPerUnit(rateMap, sortedDates, to, targetDate, maxLookbackDays)
+    if (rate === null) throw notFound(to)
     jpyPerTo = rate
     usedDateTo = usedDate
     result = amtJpy / rate

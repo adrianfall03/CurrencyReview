@@ -1,8 +1,7519 @@
 {
  "source": "SMBC Exchange Quotations",
  "note": "JPY per `unit` of currency",
- "updatedAt": "2026-12-23T08:24:21.562Z",
+ "updatedAt": "2026-12-23T08:54:44.467Z",
  "dates": {
+  "2021-02-01": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 104.71
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 126.98
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 143.59
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 117.51
+    }
+   }
+  },
+  "2021-02-02": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 104.92
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 126.58
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 143.35
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 116.98
+    }
+   }
+  },
+  "2021-02-03": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 105.04
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 126.49
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 143.53
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 117.02
+    }
+   }
+  },
+  "2021-02-04": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 105.04
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 126.42
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 143.3
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 116.87
+    }
+   }
+  },
+  "2021-02-05": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 105.55
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 126.32
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 144.47
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 116.78
+    }
+   }
+  },
+  "2021-02-08": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 105.55
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 127.02
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 144.97
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 117.26
+    }
+   }
+  },
+  "2021-02-09": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 105.18
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 126.82
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 144.68
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 117.07
+    }
+   }
+  },
+  "2021-02-10": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 104.62
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 126.74
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 144.51
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 117.18
+    }
+   }
+  },
+  "2021-02-12": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 104.75
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 127
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 144.65
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 117.67
+    }
+   }
+  },
+  "2021-02-15": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 105.12
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 127.42
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 145.82
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 117.85
+    }
+   }
+  },
+  "2021-02-16": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 105.49
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 128.01
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 146.91
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 118.63
+    }
+   }
+  },
+  "2021-02-17": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 106.17
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 128.32
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 147.22
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 118.82
+    }
+   }
+  },
+  "2021-02-18": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 105.75
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 127.4
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 146.71
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 117.75
+    }
+   }
+  },
+  "2021-02-19": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 105.73
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 127.85
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 147.72
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 117.99
+    }
+   }
+  },
+  "2021-02-22": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 105.5
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 127.9
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 147.97
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 117.64
+    }
+   }
+  },
+  "2021-02-24": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 105.42
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 128.11
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 148.94
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 116.41
+    }
+   }
+  },
+  "2021-02-25": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 106.06
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 128.95
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 150.05
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 116.92
+    }
+   }
+  },
+  "2021-02-26": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 106.25
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 129.17
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 148.48
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 117.36
+    }
+   }
+  },
+  "2025-11-04": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.39
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.64
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.64
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.77
+    }
+   }
+  },
+  "2025-11-05": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.48
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 176.2
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.78
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.41
+    }
+   }
+  },
+  "2025-11-06": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.04
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.15
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.18
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.27
+    }
+   }
+  },
+  "2025-11-07": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.3
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 176.85
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.33
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.82
+    }
+   }
+  },
+  "2025-11-10": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.93
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.85
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.37
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.86
+    }
+   }
+  },
+  "2025-11-11": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.33
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 178.27
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.24
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 191.5
+    }
+   }
+  },
+  "2025-11-12": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.31
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 178.71
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.86
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 192.69
+    }
+   }
+  },
+  "2025-11-13": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.03
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.57
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.37
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.08
+    }
+   }
+  },
+  "2025-11-14": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.74
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.96
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.34
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.96
+    }
+   }
+  },
+  "2025-11-17": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.7
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.54
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.52
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.64
+    }
+   }
+  },
+  "2025-11-18": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.35
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.99
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 204.3
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.07
+    }
+   }
+  },
+  "2025-11-19": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.54
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 180.13
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 204.43
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.4
+    }
+   }
+  },
+  "2025-11-20": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.29
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.32
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 205.31
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.12
+    }
+   }
+  },
+  "2025-11-21": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.48
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.57
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 206.09
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.41
+    }
+   }
+  },
+  "2025-11-25": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.89
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 180.75
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 205.64
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194
+    }
+   }
+  },
+  "2025-11-26": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.39
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 180.82
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 205.86
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 193.5
+    }
+   }
+  },
+  "2025-11-27": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.9
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 180.88
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 206.57
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.03
+    }
+   }
+  },
+  "2025-11-28": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.63
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.6
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 207.33
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.62
+    }
+   }
+  },
+  "2025-12-01": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.87
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 180.87
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 206.4
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.04
+    }
+   }
+  },
+  "2025-12-02": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.7
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 180.66
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 205.59
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 193.37
+    }
+   }
+  },
+  "2025-12-03": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.84
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.24
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 206.04
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.14
+    }
+   }
+  },
+  "2025-12-04": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.29
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.07
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 207.16
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 193.97
+    }
+   }
+  },
+  "2025-12-05": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.14
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 180.71
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 206.79
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 193.01
+    }
+   }
+  },
+  "2025-12-08": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.24
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 180.78
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 206.93
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 193.04
+    }
+   }
+  },
+  "2025-12-09": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.03
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.6
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 207.91
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 193.35
+    }
+   }
+  },
+  "2025-12-10": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.89
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.4
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.71
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.6
+    }
+   }
+  },
+  "2025-12-11": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.87
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.31
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.6
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.86
+    }
+   }
+  },
+  "2025-12-12": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.78
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.89
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.75
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.9
+    }
+   }
+  },
+  "2025-12-15": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.02
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.04
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.51
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.83
+    }
+   }
+  },
+  "2025-12-16": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.12
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.25
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 207.44
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.75
+    }
+   }
+  },
+  "2025-12-17": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.71
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.74
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 207.65
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.55
+    }
+   }
+  },
+  "2025-12-18": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.63
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.69
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.12
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.69
+    }
+   }
+  },
+  "2025-12-19": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.84
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.74
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.59
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 196.15
+    }
+   }
+  },
+  "2025-12-22": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.67
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.68
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.1
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.4
+    }
+   }
+  },
+  "2025-12-23": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.76
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.46
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.27
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.05
+    }
+   }
+  },
+  "2025-12-24": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.22
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.26
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.12
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.35
+    }
+   }
+  },
+  "2025-12-25": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.92
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.52
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.52
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.25
+    }
+   }
+  },
+  "2025-12-26": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.51
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.51
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.48
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.54
+    }
+   }
+  },
+  "2025-12-29": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.47
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.29
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.41
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.44
+    }
+   }
+  },
+  "2025-12-30": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.53
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.25
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.32
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.37
+    }
+   }
+  },
+  "2026-01-05": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.29
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.08
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.44
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.35
+    }
+   }
+  },
+  "2026-01-06": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.71
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.52
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.09
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 197.69
+    }
+   }
+  },
+  "2026-01-07": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.63
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.08
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.5
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 196.82
+    }
+   }
+  },
+  "2026-01-08": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.85
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.11
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.12
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 196.55
+    }
+   }
+  },
+  "2026-01-09": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.14
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.13
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.09
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 196.57
+    }
+   }
+  },
+  "2026-01-13": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.29
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.57
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.23
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.41
+    }
+   }
+  },
+  "2026-01-14": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.27
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.42
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.85
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.67
+    }
+   }
+  },
+  "2026-01-15": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.58
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.54
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.1
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.13
+    }
+   }
+  },
+  "2026-01-16": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.77
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.22
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.32
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 197.35
+    }
+   }
+  },
+  "2026-01-19": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.55
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.21
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.13
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 197.28
+    }
+   }
+  },
+  "2026-01-20": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.19
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.09
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.24
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.13
+    }
+   }
+  },
+  "2026-01-21": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.25
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.44
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.64
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.16
+    }
+   }
+  },
+  "2026-01-22": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.24
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.92
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.48
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.87
+    }
+   }
+  },
+  "2026-01-23": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.62
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.33
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.11
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.81
+    }
+   }
+  },
+  "2026-01-26": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.87
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.71
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.51
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.37
+    }
+   }
+  },
+  "2026-01-27": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.31
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.24
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.02
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.42
+    }
+   }
+  },
+  "2026-01-28": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 152.55
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.24
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.76
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.73
+    }
+   }
+  },
+  "2026-01-29": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.14
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.35
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.67
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.87
+    }
+   }
+  },
+  "2026-01-30": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.58
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.17
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.65
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.21
+    }
+   }
+  },
+  "2026-02-02": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.29
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.24
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.72
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.94
+    }
+   }
+  },
+  "2026-02-03": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.58
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.62
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.85
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.67
+    }
+   }
+  },
+  "2026-02-04": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.07
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.4
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.74
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.02
+    }
+   }
+  },
+  "2026-02-05": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.85
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.13
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.12
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.68
+    }
+   }
+  },
+  "2026-02-06": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.82
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.66
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.1
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.52
+    }
+   }
+  },
+  "2026-02-09": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.94
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.64
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.61
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.22
+    }
+   }
+  },
+  "2026-02-10": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.17
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.84
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.59
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.35
+    }
+   }
+  },
+  "2026-02-12": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.33
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.08
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.97
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.85
+    }
+   }
+  },
+  "2026-02-13": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 152.95
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.52
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.32
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.74
+    }
+   }
+  },
+  "2026-02-16": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.07
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.62
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.89
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.08
+    }
+   }
+  },
+  "2026-02-17": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.34
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.57
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.88
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.09
+    }
+   }
+  },
+  "2026-02-18": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.22
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.52
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 207.83
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.91
+    }
+   }
+  },
+  "2026-02-19": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.8
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.49
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.83
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.21
+    }
+   }
+  },
+  "2026-02-20": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.15
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.58
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.88
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.12
+    }
+   }
+  },
+  "2026-02-24": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.83
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.45
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.91
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.83
+    }
+   }
+  },
+  "2026-02-25": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.85
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.5
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.46
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.38
+    }
+   }
+  },
+  "2026-02-26": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.18
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.51
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.81
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.15
+    }
+   }
+  },
+  "2026-02-27": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.77
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.72
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.07
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.33
+    }
+   }
+  },
+  "2026-03-02": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.57
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.27
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.15
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.58
+    }
+   }
+  },
+  "2026-03-03": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.45
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.06
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.12
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.96
+    }
+   }
+  },
+  "2026-03-04": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.7
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.82
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.23
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.53
+    }
+   }
+  },
+  "2026-03-05": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.66
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.4
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 209.72
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.13
+    }
+   }
+  },
+  "2026-03-06": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.55
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.92
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.55
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.68
+    }
+   }
+  },
+  "2026-03-09": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.71
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.77
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.08
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.98
+    }
+   }
+  },
+  "2026-03-10": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.73
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.33
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.93
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.92
+    }
+   }
+  },
+  "2026-03-11": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.23
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.85
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.57
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.17
+    }
+   }
+  },
+  "2026-03-12": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.05
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.66
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.02
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.49
+    }
+   }
+  },
+  "2026-03-13": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.26
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.5
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.85
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.6
+    }
+   }
+  },
+  "2026-03-16": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.42
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.58
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.41
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.93
+    }
+   }
+  },
+  "2026-03-17": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.37
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.1
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.01
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.04
+    }
+   }
+  },
+  "2026-03-18": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.21
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.6
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.64
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.66
+    }
+   }
+  },
+  "2026-03-19": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.89
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.38
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.25
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.68
+    }
+   }
+  },
+  "2026-03-23": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.52
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.07
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.38
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202
+    }
+   }
+  },
+  "2026-03-24": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.47
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.71
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.37
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201
+    }
+   }
+  },
+  "2026-03-25": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.68
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.53
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.19
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.52
+    }
+   }
+  },
+  "2026-03-26": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.5
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.29
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.09
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.21
+    }
+   }
+  },
+  "2026-03-27": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.58
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.92
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.77
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.55
+    }
+   }
+  },
+  "2026-03-30": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.05
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.15
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.11
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.41
+    }
+   }
+  },
+  "2026-03-31": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.9
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.44
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.05
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.1
+    }
+   }
+  },
+  "2026-04-01": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.87
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.86
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.5
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.19
+    }
+   }
+  },
+  "2026-04-02": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.71
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.99
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.32
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.91
+    }
+   }
+  },
+  "2026-04-03": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.69
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.25
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.33
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.74
+    }
+   }
+  },
+  "2026-04-06": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.77
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.91
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.88
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.34
+    }
+   }
+  },
+  "2026-04-07": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.85
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.43
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.58
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.99
+    }
+   }
+  },
+  "2026-04-08": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.63
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.11
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.47
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.42
+    }
+   }
+  },
+  "2026-04-09": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.94
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.23
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.87
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.58
+    }
+   }
+  },
+  "2026-04-10": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.3
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.16
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.84
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.19
+    }
+   }
+  },
+  "2026-04-13": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.88
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.8
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.27
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.64
+    }
+   }
+  },
+  "2026-04-14": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.26
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 187.39
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.22
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.24
+    }
+   }
+  },
+  "2026-04-15": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.91
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 187.39
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.7
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.31
+    }
+   }
+  },
+  "2026-04-16": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.78
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 187.42
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.51
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.12
+    }
+   }
+  },
+  "2026-04-17": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.42
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 187.76
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.58
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.39
+    }
+   }
+  },
+  "2026-04-20": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.01
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.9
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.6
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.08
+    }
+   }
+  },
+  "2026-04-21": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.01
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 187.38
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.11
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 204.12
+    }
+   }
+  },
+  "2026-04-22": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.29
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 187.12
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.31
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 204.03
+    }
+   }
+  },
+  "2026-04-23": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.39
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.68
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.37
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.04
+    }
+   }
+  },
+  "2026-04-24": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.88
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.79
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.39
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.15
+    }
+   }
+  },
+  "2026-04-27": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.56
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.89
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.68
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203
+    }
+   }
+  },
+  "2026-04-28": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.51
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.87
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.88
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.99
+    }
+   }
+  },
+  "2026-04-30": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.39
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 187.37
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.35
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.72
+    }
+   }
+  },
+  "2026-05-01": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.18
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.34
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.83
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.15
+    }
+   }
+  },
+  "2026-05-07": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.4
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.71
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.58
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.69
+    }
+   }
+  },
+  "2026-05-08": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.03
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.12
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.81
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.01
+    }
+   }
+  },
+  "2026-05-11": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.03
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.86
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.47
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.71
+    }
+   }
+  },
+  "2026-05-12": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.42
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.3
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.06
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.98
+    }
+   }
+  },
+  "2026-05-13": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.81
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.17
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.56
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.06
+    }
+   }
+  },
+  "2026-05-14": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.92
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.68
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.89
+    }
+   }
+  },
+  "2026-05-15": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.58
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.73
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.12
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.91
+    }
+   }
+  },
+  "2026-05-18": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.99
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.52
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.54
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.79
+    }
+   }
+  },
+  "2026-05-19": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.04
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.15
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.45
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.47
+    }
+   }
+  },
+  "2026-05-20": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.04
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.55
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.07
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.47
+    }
+   }
+  },
+  "2026-05-21": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.96
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.81
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.61
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.8
+    }
+   }
+  },
+  "2026-05-22": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.19
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.84
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.78
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.27
+    }
+   }
+  },
+  "2026-05-25": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.91
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.08
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.35
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.26
+    }
+   }
+  },
+  "2026-05-26": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.03
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.08
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.63
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.92
+    }
+   }
+  },
+  "2026-05-27": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.34
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.44
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.42
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.83
+    }
+   }
+  },
+  "2026-05-28": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.64
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.42
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.11
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.46
+    }
+   }
+  },
+  "2026-05-29": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.38
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.63
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.27
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.29
+    }
+   }
+  },
+  "2026-06-01": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.5
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.74
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.48
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 203.76
+    }
+   }
+  },
+  "2026-06-02": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.74
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.76
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.93
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.97
+    }
+   }
+  },
+  "2026-06-03": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.99
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.02
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.41
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.98
+    }
+   }
+  },
+  "2026-06-04": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.99
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.67
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.82
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.14
+    }
+   }
+  },
+  "2026-06-05": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.04
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.81
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.82
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.68
+    }
+   }
+  },
+  "2026-06-08": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.38
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.93
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.04
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.41
+    }
+   }
+  },
+  "2026-06-09": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.31
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.79
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.77
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.74
+    }
+   }
+  },
+  "2026-06-10": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.45
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.11
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.6
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.66
+    }
+   }
+  },
+  "2026-06-11": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.61
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.33
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.74
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.79
+    }
+   }
+  },
+  "2026-06-12": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.23
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.37
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.92
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.27
+    }
+   }
+  },
+  "2026-06-15": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.17
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.81
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.41
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.55
+    }
+   }
+  },
+  "2026-06-16": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.24
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.7
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.91
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.56
+    }
+   }
+  },
+  "2026-06-17": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.46
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.28
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.48
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 202.27
+    }
+   }
+  },
+  "2026-06-18": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.81
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.14
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.99
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.14
+    }
+   }
+  },
+  "2026-06-19": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 161.18
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.76
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.95
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.25
+    }
+   }
+  },
+  "2026-06-22": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 161.6
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.19
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.57
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.8
+    }
+   }
+  },
+  "2026-06-23": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 161.64
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.71
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.14
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.83
+    }
+   }
+  },
+  "2026-06-24": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 161.66
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.89
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.46
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.53
+    }
+   }
+  },
+  "2026-06-25": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 161.82
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.71
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.07
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.04
+    }
+   }
+  },
+  "2026-06-26": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 161.88
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.93
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.57
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.65
+    }
+   }
+  },
+  "2026-06-29": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 161.76
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.18
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.51
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.75
+    }
+   }
+  },
+  "2026-06-30": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.39
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.3
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.05
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.93
+    }
+   }
+  },
+  "2026-07-01": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.73
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.66
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.55
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.17
+    }
+   }
+  },
+  "2026-07-02": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.66
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.04
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.86
+    }
+   }
+  },
+  "2026-07-03": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 161.33
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.32
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.29
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.51
+    }
+   }
+  },
+  "2026-07-06": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 161.6
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.85
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.78
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.02
+    }
+   }
+  },
+  "2026-07-07": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.15
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.52
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 217.12
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.23
+    }
+   }
+  },
+  "2026-07-08": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.36
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.24
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.83
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.67
+    }
+   }
+  },
+  "2026-07-09": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.54
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.65
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 217.75
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.09
+    }
+   }
+  },
+  "2026-07-10": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.15
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.48
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 217.65
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.05
+    }
+   }
+  },
+  "2026-07-13": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.13
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.78
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.91
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.06
+    }
+   }
+  },
+  "2026-07-14": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.36
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.91
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.83
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.31
+    }
+   }
+  },
+  "2026-07-15": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.17
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.39
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 217.34
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.43
+    }
+   }
+  },
+  "2026-07-16": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.22
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.03
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 219.5
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 201.34
+    }
+   }
+  },
+  "2026-07-17": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.51
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.03
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 219.03
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.9
+    }
+   }
+  },
+  "2026-07-21": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 162.55
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.55
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 218.39
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.56
+    }
+   }
+  },
+  "2026-07-22": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 163.21
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.11
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 218.42
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.75
+    }
+   }
+  },
+  "2026-07-23": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 163.15
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.2
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 218.28
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.26
+    }
+   }
+  },
+  "2026-07-24": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 164.01
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.61
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 218.41
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.65
+    }
+   }
+  },
+  "2026-07-27": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 163.69
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.61
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 218.54
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.87
+    }
+   }
+  },
+  "2026-07-28": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 163.83
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.27
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 217.71
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.96
+    }
+   }
+  },
+  "2026-07-29": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 163.73
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 186.44
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 217.65
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.77
+    }
+   }
+  },
+  "2026-07-30": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 163.51
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 187.3
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 218.4
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 200.63
+    }
+   }
+  },
+  "2026-07-31": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.72
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.12
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.35
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 199.28
+    }
+   }
+  },
+  "2026-08-03": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.76
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.82
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.14
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 193.08
+    }
+   }
+  },
+  "2026-08-04": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.46
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.24
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.47
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.4
+    }
+   }
+  },
+  "2026-08-05": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.59
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.75
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.01
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 194.77
+    }
+   }
+  },
+  "2026-08-06": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.79
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.37
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 212.54
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.53
+    }
+   }
+  },
+  "2026-08-07": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.64
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.75
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.32
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.01
+    }
+   }
+  },
+  "2026-08-10": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.99
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 182.59
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 213.19
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.34
+    }
+   }
+  },
+  "2026-08-12": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.39
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.94
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.32
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 196.29
+    }
+   }
+  },
+  "2026-08-13": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.38
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.7
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.07
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.92
+    }
+   }
+  },
+  "2026-08-14": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.45
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.97
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.24
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.79
+    }
+   }
+  },
+  "2026-08-17": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.11
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.22
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.64
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.83
+    }
+   }
+  },
+  "2026-08-18": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.51
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.73
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.12
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 196.66
+    }
+   }
+  },
+  "2026-08-19": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.5
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.65
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.87
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 196.31
+    }
+   }
+  },
+  "2026-08-20": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.48
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 184.99
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 215.55
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.2
+    }
+   }
+  },
+  "2026-08-21": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.13
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.93
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 217.07
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.74
+    }
+   }
+  },
+  "2026-08-24": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.81
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.54
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.82
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.41
+    }
+   }
+  },
+  "2026-08-25": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.23
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.81
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 217.16
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.37
+    }
+   }
+  },
+  "2026-08-26": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.17
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.82
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 217.24
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.49
+    }
+   }
+  },
+  "2026-08-27": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.22
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.54
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.43
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 197.59
+    }
+   }
+  },
+  "2026-08-28": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.4
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.73
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.72
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 198.11
+    }
+   }
+  },
+  "2026-08-31": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.03
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.51
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.78
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 197.96
+    }
+   }
+  },
+  "2026-09-01": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.79
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.68
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.6
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 197.61
+    }
+   }
+  },
+  "2026-09-02": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 160.28
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 185.67
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 216.55
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 197.24
+    }
+   }
+  },
+  "2026-09-03": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.71
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 183.9
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 214.1
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 195.17
+    }
+   }
+  },
+  "2026-09-04": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.75
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.12
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.79
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 192.74
+    }
+   }
+  },
+  "2026-09-07": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.96
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 181.18
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.87
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 192.59
+    }
+   }
+  },
+  "2026-09-08": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.75
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 178.77
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.25
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.93
+    }
+   }
+  },
+  "2026-09-09": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.75
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 178.83
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.29
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.98
+    }
+   }
+  },
+  "2026-09-10": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.73
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 178.82
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.3
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.7
+    }
+   }
+  },
+  "2026-09-11": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.65
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.6
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 209.01
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.08
+    }
+   }
+  },
+  "2026-09-14": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 153.69
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 178.08
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 207.79
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 188
+    }
+   }
+  },
+  "2026-09-15": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 154.69
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 178.61
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.79
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.13
+    }
+   }
+  },
+  "2026-09-16": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 155.42
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.26
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 209.34
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.63
+    }
+   }
+  },
+  "2026-09-17": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.25
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.06
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.95
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.1
+    }
+   }
+  },
+  "2026-09-18": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.34
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.46
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.89
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.53
+    }
+   }
+  },
+  "2026-09-24": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.1
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.76
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 209.07
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 191.43
+    }
+   }
+  },
+  "2026-09-25": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.78
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 180.53
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 209.83
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 191.56
+    }
+   }
+  },
+  "2026-09-28": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.77
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.62
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.86
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.18
+    }
+   }
+  },
+  "2026-09-29": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.4
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 178.84
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.46
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 188.98
+    }
+   }
+  },
+  "2026-09-30": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.31
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 178.28
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.06
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 188.51
+    }
+   }
+  },
+  "2026-10-01": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.97
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 179.04
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 209.66
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.12
+    }
+   }
+  },
+  "2026-10-02": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.16
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.69
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.61
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.16
+    }
+   }
+  },
+  "2026-10-05": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.78
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.41
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.92
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.35
+    }
+   }
+  },
+  "2026-10-06": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.93
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.17
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.78
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.96
+    }
+   }
+  },
+  "2026-10-07": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.52
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 178.34
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.26
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.37
+    }
+   }
+  },
+  "2026-10-08": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.95
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 176.87
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 208.67
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.5
+    }
+   }
+  },
+  "2026-10-09": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.17
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.42
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 209.35
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.2
+    }
+   }
+  },
+  "2026-10-13": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.54
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 176.87
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 209.42
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 189.96
+    }
+   }
+  },
+  "2026-10-14": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.48
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.51
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.14
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.27
+    }
+   }
+  },
+  "2026-10-15": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.99
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 176.87
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 209.08
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.07
+    }
+   }
+  },
+  "2026-10-16": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.2
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.37
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 209.96
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.97
+    }
+   }
+  },
+  "2026-10-19": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.95
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.3
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.5
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 191.52
+    }
+   }
+  },
+  "2026-10-20": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.61
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.93
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.21
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 192.05
+    }
+   }
+  },
+  "2026-10-21": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.41
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.88
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.87
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 191.76
+    }
+   }
+  },
+  "2026-10-22": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.27
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 177.75
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.99
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 191.87
+    }
+   }
+  },
+  "2026-10-23": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 156.5
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 175.59
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 209.79
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.78
+    }
+   }
+  },
+  "2026-10-26": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.24
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 176.36
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.42
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.85
+    }
+   }
+  },
+  "2026-10-27": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.64
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 176.1
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.34
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.39
+    }
+   }
+  },
+  "2026-10-28": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.87
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 175.61
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.03
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.32
+    }
+   }
+  },
+  "2026-10-29": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 158.03
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 176.01
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 210.42
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 190.44
+    }
+   }
+  },
+  "2026-10-30": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 157.6
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 176.34
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.11
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 191.73
+    }
+   }
+  },
   "2026-11-02": {
    "pub": 1,
    "rates": {
@@ -1240,6 +8751,35 @@
      "unit": 1,
      "tts": 9.58,
      "ttb": 7.58
+    }
+   }
+  },
+  "2026-11-13": {
+   "src": "monthly",
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 159.93
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 176.74
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 211.59
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": null,
+     "ttb": null,
+     "ttm": 191.19
     }
    }
   },

@@ -10,13 +10,18 @@ import repoSnapshot from '@/data/smbc-rates.json'
 // them in Vercel Blob as smbc-rates-<timestamp>.json:
 //   { dates: { "YYYY-MM-DD": { pub, rates: { USD: { unit: 1, tts, ttb }, THB: { unit: 100, ... } } } } }
 // Rates are JPY per `unit` of the currency. TTM is (TTS + TTB) / 2, which is how
-// SMBC derives its published 仲値.
+// SMBC derives its published 仲値. Older days known only from SMBC's monthly PDFs
+// (src: 'monthly') carry just `ttm` for USD / EUR / GBP / CHF.
 
-interface SmbcQuote { unit: number; tts: number | null; ttb: number | null }
+interface SmbcQuote { unit: number; tts: number | null; ttb: number | null; ttm?: number | null }
+interface SmbcDay { pub?: number; src?: 'monthly'; rates: { [code: string]: SmbcQuote } }
 interface SmbcStore {
   updatedAt: string | null
-  dates: { [date: string]: { pub?: number; rates: { [code: string]: SmbcQuote } } }
+  dates: { [date: string]: SmbcDay }
 }
+
+/** Search at most this many days back for a rate (covers Golden Week / New Year). */
+export const SMBC_MAX_LOOKBACK_DAYS = 7
 
 export interface SmbcData {
   store: SmbcStore
@@ -24,6 +29,7 @@ export interface SmbcData {
   sortedDates: string[]
   minDate: string
   maxDate: string
+  fullFrom: string
 }
 
 function toData(store: SmbcStore): SmbcData {
@@ -31,7 +37,7 @@ function toData(store: SmbcStore): SmbcData {
   const codes = new Set<string>()
   for (const d of sortedDates) {
     for (const [code, q] of Object.entries(store.dates[d].rates)) {
-      if (q.tts !== null || q.ttb !== null) codes.add(code)
+      if (q.tts !== null || q.ttb !== null || (q.ttm ?? null) !== null) codes.add(code)
     }
   }
   return {
@@ -40,6 +46,7 @@ function toData(store: SmbcStore): SmbcData {
     sortedDates,
     minDate: sortedDates[0] ?? '',
     maxDate: sortedDates[sortedDates.length - 1] ?? '',
+    fullFrom: sortedDates.find((d) => store.dates[d].src !== 'monthly') ?? '',
   }
 }
 
@@ -79,11 +86,19 @@ async function _fetchSmbc(): Promise<SmbcData> {
   if (!res.ok) throw new Error(`Blob fetch failed: HTTP ${res.status}`)
   const store: SmbcStore = await res.json()
 
-  // Prefer whichever copy has more history (the Blob should never be behind,
-  // but if it was recreated empty the committed snapshot still has the old days).
-  const blobDays = Object.keys(store.dates ?? {}).length
-  const snapDays = Object.keys(snapshot.dates ?? {}).length
-  return toData(snapDays > blobDays ? snapshot : store)
+  // Union of Blob and the committed snapshot: the snapshot may hold days the Blob
+  // lacks (e.g. a backfill committed before the next sync run, or a recreated Blob).
+  return toData(mergeStores(store, snapshot))
+}
+
+function mergeStores(primary: SmbcStore, extra: SmbcStore): SmbcStore {
+  const dates: { [date: string]: SmbcDay } = { ...(primary.dates ?? {}) }
+  for (const [d, day] of Object.entries(extra.dates ?? {})) {
+    const cur = dates[d]
+    // A daily-PDF entry beats a monthly-only one
+    if (!cur || (cur.src === 'monthly' && day.src !== 'monthly')) dates[d] = day
+  }
+  return { ...primary, dates }
 }
 
 export const getSmbcData = unstable_cache(_fetchSmbc, ['smbc-blob-rates'], {
@@ -94,14 +109,15 @@ export const getSmbcData = unstable_cache(_fetchSmbc, ['smbc-blob-rates'], {
 function pick(q: SmbcQuote, basis: RateBasis): number | null {
   if (basis === 'tts') return q.tts
   if (basis === 'ttb') return q.ttb
+  if (q.ttm !== undefined && q.ttm !== null) return q.ttm
   return q.tts !== null && q.ttb !== null ? (q.tts + q.ttb) / 2 : null
 }
 
 /** Flatten the store into the conversion engine's RateMap for one rate basis. */
 export async function getSmbcRates(
   basis: RateBasis
-): Promise<{ rateMap: RateMap; sortedDates: string[] }> {
-  const { store, sortedDates } = await getSmbcData()
+): Promise<{ rateMap: RateMap; sortedDates: string[]; fullFrom: string }> {
+  const { store, sortedDates, fullFrom } = await getSmbcData()
   const rateMap: RateMap = {}
   for (const d of sortedDates) {
     const row: { [code: string]: number | null } = {}
@@ -113,5 +129,5 @@ export async function getSmbcRates(
     }
     rateMap[d] = row
   }
-  return { rateMap, sortedDates }
+  return { rateMap, sortedDates, fullFrom }
 }

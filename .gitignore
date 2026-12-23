@@ -22,3 +22,6 @@ user_config.json
 # OS artifacts
 Thumbs.db
 Desktop.ini
+
+# Local download cache (scripts/backfill-smbc-wayback.mjs)
+.cache/

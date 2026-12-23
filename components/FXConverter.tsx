@@ -75,6 +75,7 @@ const I18N = {
     basis_ttm: 'TTM — mid rate',
     basis_tts: 'TTS — selling',
     basis_ttb: 'TTB — buying',
+    smbc_coverage: 'TTS/TTB and all currencies from {date}. Earlier dates: TTM for USD/EUR/GBP/CHF only.',
   },
   ja: {
     app_title: '為替換算',
@@ -118,6 +119,7 @@ const I18N = {
     basis_ttm: 'TTM（仲値）',
     basis_tts: 'TTS（電信売相場）',
     basis_ttb: 'TTB（電信買相場）',
+    smbc_coverage: 'TTS/TTB・全通貨は {date} 以降。それ以前は USD/EUR/GBP/CHF の TTM のみ。',
   },
 } as const
 
@@ -192,6 +194,7 @@ export default function FXConverter() {
   const [years, setYears]   = useState<string[]>([])
   const [minDate, setMinDate] = useState('')
   const [maxDate, setMaxDate] = useState('')
+  const [fullFrom, setFullFrom] = useState('')
   const [loaded, setLoaded] = useState(false)
   const [loadedLabel, setLoadedLabel] = useState('')
 
@@ -235,6 +238,7 @@ export default function FXConverter() {
       setYears(data.years)
       setMinDate(data.minDate)
       setMaxDate(data.maxDate)
+      setFullFrom(data.fullFrom && data.fullFrom > data.minDate ? data.fullFrom : '')
       setLoaded(true)
       setLoadedLabel(src === 'mizuho' ? t('source_mizuho') : src === 'ecb' ? t('source_ecb') : src === 'smbc' ? t('source_smbc') : t('source_murc'))
       setFrom(prev => data.currencies.includes(prev) ? prev : 'JPY')
@@ -438,6 +442,9 @@ export default function FXConverter() {
                   <>
                     <span className="source-chip">{loadedLabel}</span>
                     {minDate && maxDate && <span className="range-text">{t('range_available', { min: minDate, max: maxDate })}</span>}
+                    {source === 'smbc' && fullFrom && (
+                      <span className="range-text" style={{ flexBasis: '100%' }}>{t('smbc_coverage', { date: fullFrom })}</span>
+                    )}
                   </>
                 ) : (
                   <span className="range-text">{t('not_loaded')}</span>

@@ -54,6 +54,7 @@ export async function GET(req: NextRequest) {
         minDate: data.minDate,
         maxDate: data.maxDate,
         years,
+        fullFrom: data.fullFrom,
       }
       return NextResponse.json(res)
     }

@@ -8,6 +8,8 @@ export interface CurrenciesResponse {
   minDate: string
   maxDate: string
   years: string[]
+  /** SMBC: first date with full data (TTS / TTB, all currencies); earlier days are TTM for 4 majors only */
+  fullFrom?: string
 }
 
 export interface ConvertRequest {
