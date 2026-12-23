@@ -26,13 +26,16 @@ function loadHistory(): HistoryEntry[] {
   try { return JSON.parse(localStorage.getItem(HISTORY_KEY) || '[]') } catch { return [] }
 }
 
-const srcLabel = (s: Source) => s === 'mizuho' ? 'Mizuho' : s === 'ecb' ? 'ECB' : 'MURC'
+const srcLabel = (s: Source) => s === 'mizuho' ? 'Mizuho' : s === 'ecb' ? 'ECB' : s === 'smbc' ? 'SMBC' : 'MURC'
+
+// Sources that publish TTS / TTB as well as TTM
+const hasBasis = (s: Source) => s === 'murc' || s === 'smbc'
 
 // ─── i18n ─────────────────────────────────────────────────────
 const I18N = {
   en: {
     app_title: 'FX Converter',
-    app_subtitle: 'Accounting-grade rates · Mizuho / ECB / MURC',
+    app_subtitle: 'Accounting-grade rates · Mizuho / ECB / MURC / SMBC',
     label_source: 'Data Source',
     label_rate_basis: 'Rate basis',
     btn_refresh: 'Refresh',
@@ -68,13 +71,14 @@ const I18N = {
     source_mizuho: 'Mizuho Bank',
     source_ecb: 'ECB (Frankfurter)',
     source_murc: 'Mitsubishi (MURC)',
+    source_smbc: 'Sumitomo Mitsui (SMBC)',
     basis_ttm: 'TTM — mid rate',
     basis_tts: 'TTS — selling',
     basis_ttb: 'TTB — buying',
   },
   ja: {
     app_title: '為替換算',
-    app_subtitle: '会計向けレート · みずほ / ECB / 三菱MURC',
+    app_subtitle: '会計向けレート · みずほ / ECB / 三菱MURC / 三井住友',
     label_source: 'データソース',
     label_rate_basis: 'レート区分',
     btn_refresh: '更新',
@@ -110,6 +114,7 @@ const I18N = {
     source_mizuho: 'みずほ銀行',
     source_ecb: 'ECB（Frankfurter）',
     source_murc: '三菱MURC',
+    source_smbc: '三井住友銀行',
     basis_ttm: 'TTM（仲値）',
     basis_tts: 'TTS（電信売相場）',
     basis_ttb: 'TTB（電信買相場）',
@@ -213,7 +218,7 @@ export default function FXConverter() {
   useEffect(() => {
     document.documentElement.setAttribute(
       'data-brand',
-      source === 'mizuho' ? 'mizuho' : source === 'murc' ? 'murc' : 'ecb'
+      source === 'mizuho' ? 'mizuho' : source === 'murc' ? 'murc' : source === 'smbc' ? 'smbc' : 'ecb'
     )
   }, [source])
 
@@ -231,7 +236,7 @@ export default function FXConverter() {
       setMinDate(data.minDate)
       setMaxDate(data.maxDate)
       setLoaded(true)
-      setLoadedLabel(src === 'mizuho' ? t('source_mizuho') : src === 'ecb' ? t('source_ecb') : t('source_murc'))
+      setLoadedLabel(src === 'mizuho' ? t('source_mizuho') : src === 'ecb' ? t('source_ecb') : src === 'smbc' ? t('source_smbc') : t('source_murc'))
       setFrom(prev => data.currencies.includes(prev) ? prev : 'JPY')
       setTo(prev => data.currencies.includes(prev) ? prev : data.currencies.includes('USD') ? 'USD' : data.currencies[1] ?? 'USD')
       if (!day && data.maxDate) setDay(data.maxDate)
@@ -328,7 +333,7 @@ export default function FXConverter() {
     setLang(next); localStorage.setItem('fx-lang', next)
   }
 
-  const basisLabel = source === 'murc' ? basis.toUpperCase() : source === 'mizuho' ? 'TTM' : 'MID'
+  const basisLabel = hasBasis(source) ? basis.toUpperCase() : source === 'mizuho' ? 'TTM' : 'MID'
 
   const [resultNum, resultCcy] = (() => {
     if (!result?.result || result.result === '-') return ['—', '']
@@ -405,13 +410,14 @@ export default function FXConverter() {
                   <option value="mizuho">{t('source_mizuho')}</option>
                   <option value="ecb">{t('source_ecb')}</option>
                   <option value="murc">{t('source_murc')}</option>
+                  <option value="smbc">{t('source_smbc')}</option>
                 </select>
                 <button className="btn" onClick={() => loadCurrencies(source, true)} disabled={loading}>
                   {loading ? <><span className="spinner" />{t('btn_refreshing')}</> : t('btn_refresh')}
                 </button>
               </div>
 
-              {source === 'murc' && (
+              {hasBasis(source) && (
                 <div className="source-basis-row">
                   <span className="basis-label">{t('label_rate_basis')}</span>
                   <select

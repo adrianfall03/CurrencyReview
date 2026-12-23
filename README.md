@@ -8,7 +8,7 @@
 
 ### Overview
 FX Converter is a web-based foreign exchange calculator deployed on Vercel.  
-It supports three data sources and performs cross-rate conversion via JPY pivot.
+It supports four data sources and performs cross-rate conversion via JPY pivot.
 
 **Live demo**: deploy to Vercel with one click.
 
@@ -18,6 +18,7 @@ It supports three data sources and performs cross-rate conversion via JPY pivot.
 | Mizuho Bank | 2002-04-01 to present | TTM only |
 | ECB (Frankfurter) | 1999-01-04 to present | Mid rate |
 | Mitsubishi MURC | 2014-01-01 to present | TTM / TTS / TTB |
+| Sumitomo Mitsui SMBC | 2026-11-02 to present (accumulating) | TTM / TTS / TTB |
 
 ### Features
 - Day or month date selection
@@ -34,6 +35,7 @@ It supports three data sources and performs cross-rate conversion via JPY pivot.
 - **Mizuho**: GitHub Actions runs Playwright daily to download the CSV (bypassing Akamai WAF) and uploads it to **Vercel Blob**. The app reads from Blob.
 - **ECB**: fetched live from `api.frankfurter.app`
 - **MURC**: HTML scraping via `cheerio`
+- **SMBC**: SMBC only keeps its daily quotation PDFs online for the current and previous month. GitHub Actions (`fetch-smbc.yml`, weekdays) parses the PDFs (TTS / TTB; TTM = their midpoint, matching SMBC's published 仲値), merges new days into the history, uploads it to **Vercel Blob**, and commits a backup to `data/smbc-rates.json`. The app falls back to that file when Blob is unavailable. Some currencies (KRW, TWD, PHP, IDR, INR, HUF) have no TTB, so only TTS works for them. Days SMBC posted as scanned images (e.g. 2026-11-13) are skipped and fall back to the previous business day.
 
 ### Project Structure
 | Path | Description |
@@ -47,10 +49,14 @@ It supports three data sources and performs cross-rate conversion via JPY pivot.
 | `lib/mizuho.ts` | Mizuho CSV parser + Blob reader |
 | `lib/frankfurter.ts` | ECB/Frankfurter API client |
 | `lib/murc.ts` | MURC HTML scraper |
+| `lib/smbc.ts` | SMBC history reader (Blob, with repo snapshot fallback) |
 | `lib/rates.ts` | Conversion engine (JPY pivot) |
 | `lib/types.ts` | Shared TypeScript types |
 | `scripts/sync-mizuho.mjs` | GitHub Actions script: download CSV → upload to Blob |
 | `.github/workflows/fetch-mizuho.yml` | Daily cron (weekdays 03:00 UTC) |
+| `scripts/sync-smbc.mjs` | GitHub Actions script: parse SMBC PDFs → merge history → upload to Blob |
+| `.github/workflows/fetch-smbc.yml` | Daily cron (weekdays 03:30 / 09:00 UTC) |
+| `data/smbc-rates.json` | Committed copy of the accumulated SMBC history |
 
 ### Deployment
 1. Push to GitHub, connect repo to Vercel.
@@ -72,7 +78,7 @@ Set `BLOB_READ_WRITE_TOKEN` in `.env.local` to use the Mizuho source locally.
 
 ### 概要
 FX Converter は Vercel にデプロイする Web ベースの外貨換算ツールです。  
-3 つのデータソースに対応し、JPY を介したクロスレート計算を行います。
+4 つのデータソースに対応し、JPY を介したクロスレート計算を行います。
 
 ### データソース
 | ソース | 対応期間 | レート種別 |
@@ -80,6 +86,7 @@ FX Converter は Vercel にデプロイする Web ベースの外貨換算ツー
 | みずほ銀行 | 2002-04-01〜現在 | TTM のみ |
 | ECB（Frankfurter） | 1999-01-04〜現在 | 仲値 |
 | 三菱 MURC | 2014-01-01〜現在 | TTM / TTS / TTB |
+| 三井住友銀行 SMBC | 2026-11-02〜現在（蓄積中） | TTM / TTS / TTB |
 
 ### 主な機能
 - 日付・月次の選択
@@ -96,6 +103,7 @@ FX Converter は Vercel にデプロイする Web ベースの外貨換算ツー
 - **みずほ**: GitHub Actions が Playwright を使って毎日 CSV をダウンロード（Akamai WAF 回避）し、**Vercel Blob** にアップロード。アプリは Blob から読み込む
 - **ECB**: `api.frankfurter.app` からライム取得
 - **MURC**: `cheerio` で HTML スクレイピング
+- **SMBC**: 三井住友銀行は日次の公示相場 PDF を当月・前月分しか公開していないため、GitHub Actions（`fetch-smbc.yml`、平日）が PDF を解析（TTS / TTB、TTM はその中値＝SMBC の仲値と一致）し、履歴に追記して **Vercel Blob** にアップロード、`data/smbc-rates.json` にもバックアップをコミットします。KRW・TWD・PHP・IDR・INR・HUF は TTB がないため TTS のみ使えます。画像のみの PDF の日（例: 2026-11-13）はスキップされ、前営業日のレートが使われます。
 
 ### デプロイ手順
 1. GitHub にプッシュし、Vercel にリポジトリを接続。
@@ -117,7 +125,7 @@ npm run dev
 
 ### 概述
 FX Converter 是一个部署在 Vercel 上的网页版外汇换算工具。  
-支持三种数据来源，通过 JPY 枢轴计算交叉汇率。
+支持四种数据来源，通过 JPY 枢轴计算交叉汇率。
 
 ### 数据来源
 | 来源 | 覆盖时段 | 汇率类型 |
@@ -125,6 +133,7 @@ FX Converter 是一个部署在 Vercel 上的网页版外汇换算工具。
 | 瑞穗银行 | 2002-04-01 至今 | TTM |
 | ECB（Frankfurter） | 1999-01-04 至今 | 中间价 |
 | 三菱 MURC | 2014-01-01 至今 | TTM / TTS / TTB |
+| 三井住友银行 SMBC | 2026-11-02 至今（持续累积） | TTM / TTS / TTB |
 
 ### 主要功能
 - 支持按日期或月份换算
@@ -141,6 +150,7 @@ FX Converter 是一个部署在 Vercel 上的网页版外汇换算工具。
 - **瑞穗**: GitHub Actions 每日用 Playwright 下载 CSV（绕过 Akamai WAF），上传到 **Vercel Blob**，应用从 Blob 读取
 - **ECB**: 从 `api.frankfurter.app` 实时获取
 - **MURC**: 通过 `cheerio` 抓取 HTML
+- **SMBC**: 三井住友银行的每日公示汇率 PDF 只保留当月和上月。GitHub Actions（`fetch-smbc.yml`，工作日）解析 PDF（TTS / TTB，TTM 取中间值，与 SMBC 公布的仲值一致），把新的日期追加到历史数据中，上传到 **Vercel Blob**，并把备份提交到 `data/smbc-rates.json`。KRW、TWD、PHP、IDR、INR、HUF 没有 TTB，只能用 TTS。只有扫描图片的日期（如 2026-11-13）会被跳过，改用前一营业日汇率。
 
 ### 部署步骤
 1. 推送到 GitHub，将仓库连接到 Vercel。

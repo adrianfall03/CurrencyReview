@@ -3,6 +3,7 @@ import { revalidateTag } from 'next/cache'
 import { getMizuhoData } from '@/lib/mizuho'
 import { getFrankfurterCurrencies } from '@/lib/frankfurter'
 import { getMurcCurrencies } from '@/lib/murc'
+import { getSmbcData } from '@/lib/smbc'
 import { CurrenciesResponse } from '@/lib/types'
 
 export const runtime = 'nodejs'
@@ -41,6 +42,19 @@ export async function GET(req: NextRequest) {
       const years: string[] = []
       for (let y = 2014; y <= new Date().getFullYear(); y++) years.push(String(y))
       const res: CurrenciesResponse = { currencies, minDate: '2014-01-01', maxDate: today, years }
+      return NextResponse.json(res)
+    }
+
+    if (source === 'smbc') {
+      if (refresh) revalidateTag('smbc-rates')
+      const data = await getSmbcData()
+      const years = [...new Set(data.sortedDates.map((d) => d.slice(0, 4)))].sort()
+      const res: CurrenciesResponse = {
+        currencies: data.currencies,
+        minDate: data.minDate,
+        maxDate: data.maxDate,
+        years,
+      }
       return NextResponse.json(res)
     }
 

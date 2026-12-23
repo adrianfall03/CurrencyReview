@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { getMizuhoData } from '@/lib/mizuho'
 import { getFrankfurterRates } from '@/lib/frankfurter'
 import { getMurcRates } from '@/lib/murc'
+import { getSmbcRates } from '@/lib/smbc'
 import { convertAmount, formatNumber } from '@/lib/rates'
 import { ConvertRequest, ConvertResponse } from '@/lib/types'
 
@@ -77,6 +78,11 @@ export async function POST(req: NextRequest) {
       rateMap = data.rateMap
       sortedDates = data.sortedDates
       sourceLabel = 'ECB Mid'
+    } else if (source === 'smbc') {
+      const data = await getSmbcRates(basis ?? 'ttm')
+      rateMap = data.rateMap
+      sortedDates = data.sortedDates
+      sourceLabel = `SMBC ${(basis ?? 'ttm').toUpperCase()}`
     } else {
       const data = await getMurcRates(targetDate, basis ?? 'ttm')
       if (!data) {

@@ -1,0 +1,64 @@
+name: Fetch SMBC rates
+
+on:
+  schedule:
+    # Weekdays 03:30 UTC (12:30 JST) — SMBC's 第1公表 PDF is usually up by ~11:00 JST.
+    # A second run at 09:00 UTC (18:00 JST) picks up anything that was late.
+    - cron: '30 3 * * 1-5'
+    - cron: '0 9 * * 1-5'
+  workflow_dispatch: # allow manual trigger from GitHub UI
+
+permissions:
+  contents: write # commits data/smbc-rates.json (durable copy of the history)
+
+concurrency:
+  group: fetch-smbc
+  cancel-in-progress: false
+
+jobs:
+  fetch-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Install script dependencies
+        run: npm install --no-save pdfjs-dist@4 @vercel/blob
+
+      - name: Download SMBC PDFs, merge history, upload to Vercel Blob
+        env:
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+        run: node scripts/sync-smbc.mjs
+
+      # SMBC only keeps the current and previous month online, so the parsed
+      # history is also committed to the repo as a backup that outlives the Blob.
+      # This also runs when the sync step failed part-way: whatever parsed is kept.
+      - name: Commit updated history
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          [ -f data/smbc-rates.json ] || { echo "No history file — nothing to commit."; exit 0; }
+          git add data/smbc-rates.json
+          if git diff --cached --quiet; then
+            echo "No change to commit."
+            exit 0
+          fi
+          git commit -m "chore: record SMBC rates $(date -u +%Y-%m-%d)"
+          # Retry with rebase in case another push (e.g. the Mizuho sync) landed first.
+          for i in 1 2 3 4 5; do
+            if git push; then
+              exit 0
+            fi
+            echo "Push rejected, retrying with rebase ($i/5)…"
+            git fetch origin "${GITHUB_REF_NAME}"
+            git rebase "origin/${GITHUB_REF_NAME}" || { git rebase --abort; exit 1; }
+            sleep $((RANDOM % 5 + 1))
+          done
+          echo "Failed to push after retries."
+          exit 1
