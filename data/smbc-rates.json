@@ -1,7 +1,7 @@
 {
  "source": "SMBC Exchange Quotations",
  "note": "JPY per `unit` of currency",
- "updatedAt": "2026-12-23T08:54:44.467Z",
+ "updatedAt": "2026-12-24T10:46:06.214Z",
  "dates": {
   "2021-02-01": {
    "src": "monthly",
@@ -12965,6 +12965,161 @@
      "unit": 1,
      "tts": 9.11,
      "ttb": 7.11
+    }
+   }
+  },
+  "2026-12-24": {
+   "pub": 1,
+   "rates": {
+    "USD": {
+     "unit": 1,
+     "tts": 162.87,
+     "ttb": 160.87
+    },
+    "EUR": {
+     "unit": 1,
+     "tts": 174.2,
+     "ttb": 171.4
+    },
+    "GBP": {
+     "unit": 1,
+     "tts": 210.43,
+     "ttb": 202.43
+    },
+    "AUD": {
+     "unit": 1,
+     "tts": 107.81,
+     "ttb": 102.81
+    },
+    "CAD": {
+     "unit": 1,
+     "tts": 114.24,
+     "ttb": 111.04
+    },
+    "CHF": {
+     "unit": 1,
+     "tts": 187.99,
+     "ttb": 186.19
+    },
+    "NZD": {
+     "unit": 1,
+     "tts": 89.6,
+     "ttb": 84.5
+    },
+    "THB": {
+     "unit": 100,
+     "tts": 484,
+     "ttb": 468
+    },
+    "SGD": {
+     "unit": 1,
+     "tts": 125.26,
+     "ttb": 123.6
+    },
+    "HKD": {
+     "unit": 1,
+     "tts": 21.08,
+     "ttb": 20.22
+    },
+    "KRW": {
+     "unit": 100,
+     "tts": 12.31,
+     "ttb": null
+    },
+    "TWD": {
+     "unit": 100,
+     "tts": 501.77,
+     "ttb": null
+    },
+    "CNY": {
+     "unit": 1,
+     "tts": 24.43,
+     "ttb": 23.83
+    },
+    "PHP": {
+     "unit": 1,
+     "tts": 2.66,
+     "ttb": null
+    },
+    "IDR": {
+     "unit": 100,
+     "tts": 1,
+     "ttb": null
+    },
+    "INR": {
+     "unit": 1,
+     "tts": 1.9,
+     "ttb": null
+    },
+    "SEK": {
+     "unit": 1,
+     "tts": 15.81,
+     "ttb": 15.01
+    },
+    "DKK": {
+     "unit": 1,
+     "tts": 23.42,
+     "ttb": 22.82
+    },
+    "NOK": {
+     "unit": 1,
+     "tts": 16.57,
+     "ttb": 15.97
+    },
+    "CZK": {
+     "unit": 1,
+     "tts": 7.16,
+     "ttb": 6.96
+    },
+    "PLN": {
+     "unit": 1,
+     "tts": 39.62,
+     "ttb": 38.42
+    },
+    "HUF": {
+     "unit": 1,
+     "tts": 0.49,
+     "ttb": null
+    },
+    "TRY": {
+     "unit": 1,
+     "tts": 4.14,
+     "ttb": 2.14
+    },
+    "ZAR": {
+     "unit": 1,
+     "tts": 10.11,
+     "ttb": 8.11
+    },
+    "AED": {
+     "unit": 1,
+     "tts": 44.75,
+     "ttb": 43.39
+    },
+    "SAR": {
+     "unit": 1,
+     "tts": 43.95,
+     "ttb": 42.35
+    },
+    "KWD": {
+     "unit": 1,
+     "tts": 525.65,
+     "ttb": 509.65
+    },
+    "QAR": {
+     "unit": 1,
+     "tts": 45.09,
+     "ttb": 43.73
+    },
+    "BRL": {
+     "unit": 1,
+     "tts": 30.69,
+     "ttb": 26.69
+    },
+    "MXN": {
+     "unit": 1,
+     "tts": 9.13,
+     "ttb": 7.13
     }
    }
   }
