@@ -36,7 +36,7 @@ It supports four data sources and performs cross-rate conversion via JPY pivot.
 - **ECB**: fetched live from `api.frankfurter.app`
 - **MURC**: HTML scraping via `cheerio`
 - **SMBC**: SMBC only keeps its daily quotation PDFs online for the current and previous month. GitHub Actions (`fetch-smbc.yml`, weekdays) parses the PDFs (TTS / TTB; TTM = their midpoint, matching SMBC's published 仲値), merges new days into the history, uploads it to **Vercel Blob**, and commits a backup to `data/smbc-rates.json`. The app falls back to that file when Blob is unavailable. Some currencies (KRW, TWD, PHP, IDR, INR, HUF) have no TTB, so only TTS works for them. Days SMBC posted as scanned images (e.g. 2026-11-13) are skipped and fall back to the previous business day.
-  - **Older history**: SMBC's monthly PDFs (~13 months online, plus older ones archived by the Wayback Machine) list the daily 第一次公表仲値 of USD / EUR / GBP / CHF. The workflow parses the online ones; `scripts/backfill-smbc-wayback.mjs` (run locally, then commit) loads the archived ones from 2021-02. These days carry TTM only for those four currencies; other currencies and TTS / TTB start on the first daily PDF. Months missing from the archive (e.g. 2022-03 – 2023-11) have no data.
+  - **Older history**: SMBC's monthly PDFs (~13 months online, plus older ones archived by the Wayback Machine) list the daily 第一次公表仲値 of USD / EUR / GBP / CHF. The workflow parses the online ones; `scripts/backfill-smbc-wayback.mjs` (run locally, then commit) loads the archived ones from 2021-02. These days carry TTM only for those four currencies; other currencies and TTS / TTB start on the first daily PDF. Months missing from the archive (2022-03 – 2023-11 and 2024-01) have no data.
   - SMBC lookups never reach back more than 7 days, so a gap in the history gives an error instead of a stale rate.
 
 ### Project Structure
@@ -107,7 +107,7 @@ FX Converter は Vercel にデプロイする Web ベースの外貨換算ツー
 - **ECB**: `api.frankfurter.app` からライム取得
 - **MURC**: `cheerio` で HTML スクレイピング
 - **SMBC**: 三井住友銀行は日次の公示相場 PDF を当月・前月分しか公開していないため、GitHub Actions（`fetch-smbc.yml`、平日）が PDF を解析（TTS / TTB、TTM はその中値＝SMBC の仲値と一致）し、履歴に追記して **Vercel Blob** にアップロード、`data/smbc-rates.json` にもバックアップをコミットします。KRW・TWD・PHP・IDR・INR・HUF は TTB がないため TTS のみ使えます。画像のみの PDF の日（例: 2026-11-13）はスキップされ、前営業日のレートが使われます。
-  - **過去分**: SMBC の月次 PDF（公開中の約 13 か月分と、Wayback Machine に保存された過去分）には USD / EUR / GBP / CHF の第一次公表仲値が日次で載っています。公開中の分はワークフローが、2021-02 以降の保存分は `scripts/backfill-smbc-wayback.mjs`（ローカルで実行してコミット）が取り込みます。これらの日は 4 通貨の TTM のみで、その他の通貨と TTS / TTB は日次 PDF の初日から使えます。アーカイブにない月（例: 2022-03〜2023-11）はデータがありません。
+  - **過去分**: SMBC の月次 PDF（公開中の約 13 か月分と、Wayback Machine に保存された過去分）には USD / EUR / GBP / CHF の第一次公表仲値が日次で載っています。公開中の分はワークフローが、2021-02 以降の保存分は `scripts/backfill-smbc-wayback.mjs`（ローカルで実行してコミット）が取り込みます。これらの日は 4 通貨の TTM のみで、その他の通貨と TTS / TTB は日次 PDF の初日から使えます。アーカイブにない月（2022-03〜2023-11、2024-01）はデータがありません。
   - SMBC では 7 日を超えてさかのぼらないため、履歴の欠落時は古いレートではなくエラーになります。
 
 ### デプロイ手順
@@ -156,7 +156,7 @@ FX Converter 是一个部署在 Vercel 上的网页版外汇换算工具。
 - **ECB**: 从 `api.frankfurter.app` 实时获取
 - **MURC**: 通过 `cheerio` 抓取 HTML
 - **SMBC**: 三井住友银行的每日公示汇率 PDF 只保留当月和上月。GitHub Actions（`fetch-smbc.yml`，工作日）解析 PDF（TTS / TTB，TTM 取中间值，与 SMBC 公布的仲值一致），把新的日期追加到历史数据中，上传到 **Vercel Blob**，并把备份提交到 `data/smbc-rates.json`。KRW、TWD、PHP、IDR、INR、HUF 没有 TTB，只能用 TTS。只有扫描图片的日期（如 2026-11-13）会被跳过，改用前一营业日汇率。
-  - **更早的历史**：SMBC 的月度 PDF（官网保留约 13 个月，更早的由 Wayback Machine 存档）列有 USD / EUR / GBP / CHF 每天的第一次公表仲值。官网上的由工作流解析；2021-02 以后的存档由 `scripts/backfill-smbc-wayback.mjs`（本地运行后提交）导入。这些日期只有这 4 种货币的 TTM；其他货币和 TTS / TTB 从第一份每日 PDF 开始。存档里没有的月份（如 2022-03 – 2023-11）没有数据。
+  - **更早的历史**：SMBC 的月度 PDF（官网保留约 13 个月，更早的由 Wayback Machine 存档）列有 USD / EUR / GBP / CHF 每天的第一次公表仲值。官网上的由工作流解析；2021-02 以后的存档由 `scripts/backfill-smbc-wayback.mjs`（本地运行后提交）导入。这些日期只有这 4 种货币的 TTM；其他货币和 TTS / TTB 从第一份每日 PDF 开始。存档里没有的月份（2022-03 – 2023-11、2024-01）没有数据。
   - SMBC 最多往前回溯 7 天，所以历史有缺口时会报错，而不是悄悄用旧汇率。
 
 ### 部署步骤

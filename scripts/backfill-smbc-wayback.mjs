@@ -13,13 +13,15 @@
  *
  *   node scripts/backfill-smbc-wayback.mjs [cacheDir]
  *
- * archive.org rate-limits (HTTP 429) quickly and retrying while blocked can
- * extend the block, so requests are spaced out and the run stops at the first
- * 429. Downloaded PDFs (and the capture list) are cached in cacheDir
+ * Downloads go through curl: archive.org answers Node's built-in fetch with
+ * HTTP 429 regardless of headers, while curl is served normally. Requests are
+ * spaced out, and the run stops at the first real 429. Downloaded PDFs (and the capture list) are cached in cacheDir
  * (default: .cache/smbc-wayback, git-ignored): rerun later to continue.
  */
 
 import { writeFile, readFile, mkdir } from 'node:fs/promises'
+import { execFile } from 'node:child_process'
+import { promisify } from 'node:util'
 import path from 'node:path'
 import {
   parseSmbcMonthlyPdf, addMonthly, readRepoStore, sortedStore, REPO_FILE, ImageOnlyPdfError,
@@ -38,18 +40,23 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
 class RateLimited extends Error {}
 
+const run = promisify(execFile)
+
+/** GET url with curl; returns the body as a Buffer. */
 async function get(url, tries = 4) {
   for (let i = 1; ; i++) {
-    try {
-      const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(90000) })
-      if (res.ok) return res
-      if (res.status === 429) throw new RateLimited('archive.org rate limit (HTTP 429)')
-      if (i >= tries || res.status < 500) throw new Error(`HTTP ${res.status}`)
-      console.log(`    HTTP ${res.status}, retrying…`)
-    } catch (e) {
-      if (e instanceof RateLimited || i >= tries || /^HTTP/.test(e.message)) throw e
-      console.log(`    ${e.message}, retrying…`)
-    }
+    const { stdout } = await run(
+      'curl',
+      ['-s', '-L', '--max-time', '90', '-A', UA, '-w', '\n%{http_code}', url],
+      { encoding: 'buffer', maxBuffer: 64 * 1024 * 1024 }
+    ).catch(() => ({ stdout: Buffer.from('\n0') })) // curl failed (timeout, DNS, …)
+    const cut = stdout.lastIndexOf(0x0a)
+    const status = parseInt(stdout.subarray(cut + 1).toString(), 10) || 0
+    const body = stdout.subarray(0, cut)
+    if (status === 200) return body
+    if (status === 429) throw new RateLimited('archive.org rate limit (HTTP 429)')
+    if (i >= tries || (status >= 400 && status < 500)) throw new Error(`HTTP ${status || 'error'}`)
+    console.log(`    HTTP ${status || 'error'}, retrying…`)
     await sleep(15000 * i)
   }
 }
@@ -59,7 +66,7 @@ async function loadCaptureList() {
   try {
     return JSON.parse(await readFile(file, 'utf8'))
   } catch {}
-  const json = await (await get(CDX)).json()
+  const json = JSON.parse((await get(CDX)).toString('utf8'))
   await mkdir(CACHE_DIR, { recursive: true })
   await writeFile(file, JSON.stringify(json))
   await sleep(GAP_MS)
@@ -71,8 +78,7 @@ async function loadPdf(ym, ts, original) {
   try {
     return await readFile(file)
   } catch {}
-  const res = await get(`https://web.archive.org/web/${ts}id_/${original}`)
-  const buf = Buffer.from(await res.arrayBuffer())
+  const buf = await get(`https://web.archive.org/web/${ts}id_/${original}`)
   await mkdir(CACHE_DIR, { recursive: true })
   await writeFile(file, buf)
   await sleep(GAP_MS)
